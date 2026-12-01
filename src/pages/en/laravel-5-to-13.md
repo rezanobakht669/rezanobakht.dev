@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/Post.astro
-title: "Laravel 5.6 to 13 on a live payment platform, with zero downtime"
+title: "Upgrading Laravel from 5.6 to 13 on a live payment platform"
 date: "2026-11-23"
 lang: en
 description: "Ten framework upgrades, PHP 7.1 to 8.3, no maintenance window. What actually worked."
@@ -20,7 +20,7 @@ By July 2026 it ran Laravel 13 on PHP 8.3. Here is the path, straight from the g
 2026-07  12 -> 13
 ```
 
-Ten hops. No downtime. Here is what made that possible.
+Ten upgrades, with no downtime from the framework upgrades themselves. Here is what made that possible.
 
 ## 1. One major at a time. Never skip.
 
@@ -48,7 +48,7 @@ When a bug showed up on the Laravel 10 build while 11 was already in progress, t
 
 ## 7. Fix the database while you are in there
 
-Halfway through, we moved the tables from MyISAM to InnoDB. MyISAM has no transactions, so "transaction" code was doing nothing. For payments, that was the most important change of the whole project, and it was not even a framework change.
+Halfway through, we moved the tables from MyISAM to InnoDB. MyISAM has no transactions, so "transaction" code was doing nothing. For payments, that was the most important change of the whole project, and it was not even a framework change. It also had to happen on the live database, so we took the server down for a few minutes to make sure nothing was written mid-change.
 
 ## The part nobody puts on a slide
 

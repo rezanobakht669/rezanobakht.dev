@@ -4,19 +4,19 @@ const posts = Object.values(import.meta.glob('./en/*.md', { eager: true }))
   .sort((a, b) => b.frontmatter.date.localeCompare(a.frontmatter.date));
 const t = {
   title: 'Reza Nobakht · Software & AI Engineer · CTO @ AvalPardakht',
-  description: 'Software & AI engineer, CTO at AvalPardakht. Laravel at scale, infrastructure, and LLM features in production.',
+  description: 'Software & AI engineer, CTO at AvalPardakht. Payments backend, infrastructure, and LLM features in production.',
   name: 'Reza Nobakht',
   role: 'Software & AI Engineer · CTO @ AvalPardakht',
   lead: 'I run the engineering of a cross-border payments platform: architecture, infrastructure, and the team that ships it. Lately I put LLMs into production: tool-calling agents, AI ticket triage, LLM-as-judge evals.',
   ctaWriting: 'Read the writing', ctaResume: 'Resume (PDF)',
   stats: [
-    ['5.6→13', 'Laravel upgrades, zero downtime'],
+    ['5.6→13', 'Laravel upgrades on a live platform'],
     ['96→99%', 'platform uptime'],
-    ['8+ yrs', 'production Laravel / PHP'],
+    ['8+ yrs', 'Laravel, NestJS, FastAPI, Django, Next.js, React'],
   ],
   doLabel: '// what I do',
   cards: [
-    ['Payments backend', 'Money-moving systems in Laravel: transactions, consistency, integrations, and the boring correctness payments need.'],
+    ['Payments backend', 'Money-moving systems: transactions, consistency, integrations, and the boring correctness payments need.'],
     ['Infra & reliability', 'Active-passive failover, CI/CD, Cloudflare, monitoring. Keeping production up when the network is not.'],
     ['AI in production', 'Agents with tool calling, LLM triage, evals and AI code review in CI. Shipped, measured, not demos.'],
   ],
