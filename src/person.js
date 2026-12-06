@@ -10,5 +10,5 @@ export const person = {
   description: 'Software & AI engineer and CTO at AvalPardakht: payments backend, infrastructure, and LLM features in production.',
   knowsAbout: ['Software engineering', 'Laravel', 'PHP', 'NestJS', 'FastAPI', 'Django', 'Next.js', 'React', 'Payments', 'Backend engineering', 'Infrastructure', 'Cloudflare', 'LLM agents', 'RAG', 'AI in production'],
   address: { '@type': 'PostalAddress', addressLocality: 'Shiraz', addressCountry: 'IR' },
-  sameAs: ['https://www.linkedin.com/in/reza-nobakht', 'https://github.com/rezanobakht669', 'https://www.instagram.com/rezanobakhtdev', 'https://t.me/rezanobakhtdev'],
+  sameAs: ['https://www.linkedin.com/in/reza-nobakht', 'https://github.com/rezanobakht669', 'https://x.com/RezaNobakht', 'https://www.youtube.com/@rezanobakhtdev', 'https://www.instagram.com/rezanobakhtdev', 'https://t.me/rezanobakhtdev'],
 };

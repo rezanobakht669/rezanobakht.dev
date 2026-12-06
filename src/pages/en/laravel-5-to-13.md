@@ -3,7 +3,7 @@ layout: ../../layouts/Post.astro
 title: "Upgrading Laravel from 5.6 to 13 on a live payment platform"
 date: "2026-11-23"
 lang: en
-description: "Ten framework upgrades, PHP 7.1 to 8.3, no maintenance window. What actually worked."
+description: "Ten framework upgrades, PHP 7.1 to 8.3, one version at a time while features kept shipping. What actually worked."
 ---
 
 Our payment platform was born in 2019 on Laravel 5.6 and PHP 7.1. Money moves through it every hour, so a maintenance window was never an option, and a rewrite was never on the table.

@@ -12,9 +12,13 @@
 - [Website](https://rezanobakht.dev/)
 - [LinkedIn](https://www.linkedin.com/in/reza-nobakht)
 - [GitHub](https://github.com/rezanobakht669)
+- [X](https://x.com/RezaNobakht)
+- [Instagram](https://www.instagram.com/rezanobakhtdev)
+- [Telegram](https://t.me/rezanobakhtdev)
+- [YouTube](https://www.youtube.com/@rezanobakhtdev)
 - [Resume (PDF)](https://rezanobakht.dev/Reza_Nobakht_Resume.pdf)
 
 ## Writing
 
-- [Laravel 5.6 to 13 on a live payment platform, with zero downtime](https://rezanobakht.dev/en/laravel-5-to-13/): ten framework upgrades, PHP 7.1 to 8.3, no maintenance window, and the seven lessons that made it work.
+- [Upgrading Laravel from 5.6 to 13 on a live payment platform](https://rezanobakht.dev/en/laravel-5-to-13/): ten framework upgrades, PHP 7.1 to 8.3, one version at a time while features kept shipping, and the lessons that made it work.
 - [Persian version](https://rezanobakht.dev/fa/laravel-5-to-13/)
